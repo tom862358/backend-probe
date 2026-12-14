@@ -2,7 +2,7 @@ from flask import Flask, jsonify,request
 
 app = Flask(__name__)
 app.json.ensure_ascii = False
-app.config['JSON_SORT_KEYS'] = False
+app.json.sort_keys = False
 directions = {
     "backend": {"name": "后端开发", "core": "逻辑与排错"},
     "embedded": {"name": "嵌入式", "core": "硬件与时序"},
